@@ -5,3 +5,5 @@ Clean Code - Robert C. Martin
 Cara de Palha - Zeca Mena
 Velho do mato na cidade - Luis Maxinde
 O Programador Pragmatico - Andrew Hunt e David Thomas
+Clean Architecture - Robert C. Martin
+Git Pro - Scott Chacon
