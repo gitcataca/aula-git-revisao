@@ -1,0 +1,4 @@
+Estado: Em desenvolvimento.
+Projecto Biblioteca Digital
+
+Descricao: catalogo de livros.
