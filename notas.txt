@@ -1,4 +1,6 @@
 Estado: Em desenvolvimento.
 Projecto Biblioteca Digital
-
 Descricao: catalogo de livros.
+Projecto Biblioteca Digital
+Descricao: catalogo de livros.
+Responsavel: Equipa de desenvolvimento
