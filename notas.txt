@@ -1,2 +1,3 @@
 Projecto Biblioteca Digital
 Descricao: catalogo de livros.
+Responsavel: Equipa de desenvolvimento
